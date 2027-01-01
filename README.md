@@ -54,13 +54,16 @@
 - 🧠 Aprendizado contínuo: Python, Git e inglês técnico todos os dias
 - 🔙 Chegar a backend e full stack com projetos que eu consigo explicar
 
-## 📊 Estatísticas GitHub
+## 📊 Atividade no GitHub
 
-![Guilherme's GitHub Stats](https://github-readme-stats.vercel.app/api?username=GuilhermeGomes-dev&show_icons=true&theme=tokyonight&locale=pt-br)
+O gráfico de contribuições fica logo abaixo deste README, no meu perfil.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GuilhermeGomes-dev&layout=compact&theme=tokyonight&locale=pt-br)
+## 📬 Onde me encontrar
 
-## 📬 Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-gomes-serra-salvador-dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GuilhermeGomes-dev)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermegomess2108@gmail.com)
 
-- LinkedIn: [guilherme-gomes-serra-salvador-dev](https://www.linkedin.com/in/guilherme-gomes-serra-salvador-dev/)
-- E-mail: [guilhermegomess2108@gmail.com]
+---
+
+⭐ *"Cada linha de código é um passo a mais na jornada."*
